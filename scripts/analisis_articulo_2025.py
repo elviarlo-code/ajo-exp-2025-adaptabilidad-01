@@ -52,13 +52,44 @@ def analyze(frame, column, label):
         lower, upper = diff - margin, diff + margin
         print(f"{first} / {second}\t{diff:.3f}\t[{lower:.3f}, {upper:.3f}]\t{p_adjusted:.6f}")
 
+    fitted = values - residuals
+    return label, fitted.to_numpy().ravel(), residuals.to_numpy().ravel()
+
+
+def plot_diagnostics(diagnostics, output):
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from scipy.stats import probplot
+
+    plt.rcParams["svg.fonttype"] = "none"
+    fig, axes = plt.subplots(len(diagnostics), 2, figsize=(10, 14), layout="constrained")
+    for (label, fitted, residuals), (scatter, qq) in zip(diagnostics, axes, strict=True):
+        scatter.scatter(fitted, residuals, color="#17665e", s=20)
+        scatter.axhline(0, color="#707883", linestyle="--", linewidth=1)
+        scatter.set(title=label, xlabel="Valor ajustado", ylabel="Residuo")
+
+        (theoretical, ordered), (slope, intercept, _) = probplot(residuals)
+        qq.scatter(theoretical, ordered, color="#17665e", s=20)
+        qq.plot(theoretical, slope * theoretical + intercept, "--", color="#707883")
+        qq.set(title="Gráfico Q–Q", xlabel="Cuantil normal teórico", ylabel="Residuo ordenado")
+
+    fig.suptitle("Ajo 2025 · Diagnóstico de residuos del ANOVA en bloques", fontsize=16)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(output)
+    plt.close(fig)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
-    frame = pd.read_csv(parser.parse_args().input)
-    for column, label in RESPONSES.items():
-        analyze(frame, column, label)
+    parser.add_argument("--diagnostics", type=Path, help="Ruta de salida del gráfico (SVG, PNG o PDF)")
+    args = parser.parse_args()
+    frame = pd.read_csv(args.input)
+    diagnostics = [analyze(frame, column, label) for column, label in RESPONSES.items()]
+    if args.diagnostics:
+        plot_diagnostics(diagnostics, args.diagnostics)
 
 
 if __name__ == "__main__":
