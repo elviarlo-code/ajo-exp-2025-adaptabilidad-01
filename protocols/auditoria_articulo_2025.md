@@ -8,9 +8,7 @@ Se verificaron las sumas de peso de la submuestra, la suma comercial de los bulb
 
 ## Inclusión de Ajo Santeño
 
-T5 corresponde a Ajo Santeño, parcelas 101, 206, 302 y 405. Las cuatro tienen diez bulbos muestreados y peso del resto cosechado. Los 40 registros biométricos indican 140 días después de la siembra, frente a 172 días en los otros cultivares. El [archivo de 20 parcelas](../data/processed/parcelas_cuantitativas_sin_T5.csv) coincide con la base completa después de filtrar T5. Los archivos tabulares revisados permiten identificar qué se excluyó. El motivo de la exclusión y el criterio de cosecha de Santeño requieren confirmación en el registro de campo.
-
-Si la cosecha a 140 días respondió a la madurez comercial prevista en el protocolo, la comparación principal puede incluir las 24 parcelas y describir el rendimiento a la cosecha de cada cultivar. Si respondió a una incidencia o a un criterio diferente, corresponde documentarlo y delimitar qué variables siguen siendo comparables.
+T5 corresponde a Ajo Santeño, parcelas 101, 206, 302 y 405. Las cuatro tienen diez bulbos muestreados y peso del resto cosechado. Los 40 registros biométricos indican 140 días después de la siembra, frente a 172 días en los otros cultivares. El [archivo de 20 parcelas](../data/processed/parcelas_cuantitativas_sin_T5.csv) coincide con la base completa después de filtrar T5. El responsable del ensayo confirmó que Santeño alcanzó el criterio de madurez previsto a los 140 días y los demás cultivares a los 172 días. Se adoptan las 24 parcelas como conjunto principal para comparar el desempeño a la madurez de cada cultivar. La diferencia de 32 días se reportará como duración observada del ciclo. Queda por documentar la definición operativa del criterio de madurez utilizado en campo.
 
 ## Sensibilidad del ANOVA a la inclusión de Santeño
 
@@ -24,11 +22,15 @@ Se recalculó el efecto global de cultivar con el modelo aditivo `respuesta ~ bl
 | Ancho de bulbo | 0,001929 | 0,000623 |
 | Longitud de bulbo | 0,000040 | 0,000716 |
 
-La conclusión global sobre rendimiento cambia al incluir T5. Santeño promedió 5,29 t/ha de rendimiento total y 4,71 t/ha de rendimiento comercial estimado. INIA 104 Blanco registró 8,82 y 8,68 t/ha, respectivamente. Para determinar cuáles pares difieren se requieren contrastes ajustados por bloques y comparaciones múltiples. Quedan pendientes los diagnósticos de residuos y la decisión sobre el conjunto principal.
+La conclusión global sobre rendimiento cambia al incluir T5. Santeño promedió 5,29 t/ha de rendimiento total y 4,71 t/ha de rendimiento comercial estimado. INIA 104 Blanco registró 8,82 y 8,68 t/ha, respectivamente. 
 
 ## Implicaciones para el manuscrito
 
 - Usar la parcela como unidad experimental y las diez plantas como submuestra.
 - Distinguir rendimiento total observado y rendimiento comercial estimado.
 - Actualizar la sección 2.4. El manuscrito indica que no se hicieron comparaciones múltiples y el repositorio contiene una salida de Tukey calculada sin incorporar el bloque. Los contrastes finales deben provenir del modelo en bloques.
-- Cotejar el criterio de cosecha y el motivo de exclusión de Santeño antes de cerrar el resumen, las tablas y la conclusión de rendimiento.
+- Documentar los indicadores de campo usados para decidir la cosecha a madurez antes de cerrar Métodos.
+
+## Contrastes del análisis principal
+
+El script `python scripts/analisis_articulo_2025.py` recalcula el ANOVA y los contrastes de Tukey desde el error residual del modelo en bloques. La comparación INIA 104 Blanco menos Ajo Santeño dio 3,53 t/ha en rendimiento total (IC simultáneo del 95 % de 0,86 a 6,19; p ajustado = 0,0068) y 3,97 t/ha en rendimiento comercial estimado (IC de 0,66 a 7,27; p ajustado = 0,0146). Santeño alcanzó la madurez 32 días antes en esta campaña. El script incluye Shapiro–Wilk como diagnóstico orientativo. La inspección gráfica de residuos queda pendiente.
