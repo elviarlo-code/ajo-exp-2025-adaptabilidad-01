@@ -32,7 +32,9 @@ La duración hasta la madurez es otro criterio de interés porque determina cuá
 
 En el Perú, el Instituto Nacional de Innovación Agraria (INIA) documentó que INIA 104 Blanco Huaralino se obtuvo mediante selección a partir del cultivar Blanco Huaralino (INIA, s. f.). En 2024, el INIA aprobó la liberación de INIA 105 Donajus, desarrollado por el Programa Nacional de Hortalizas de la EEA Donoso (INIA, 2024). Estas referencias describen el origen de los materiales institucionales. Para orientar su selección junto con otros cultivares en Lambayeque, se requiere evidencia de su comportamiento bajo las mismas condiciones de evaluación en la EEA Vista Florida.
 
-El objetivo de este estudio fue comparar el rendimiento total, el rendimiento comercial estimado, el peso y las dimensiones del bulbo, y los días a madurez de seis cultivares de ajo en la EEA Vista Florida durante la campaña 2025. La evaluación buscó identificar materiales para ensayos posteriores según su desempeño productivo y la duración de su ciclo.
+El presente estudio forma parte de la etapa inicial del desarrollo de una tecnología regional de semilla de ajo para Lambayeque. En esta etapa, la evaluación en campo busca identificar cultivares con características productivas y comerciales de interés para futuras evaluaciones y para la eventual multiplicación de semilla.
+
+El objetivo fue comparar el rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho y la longitud del bulbo de seis cultivares de ajo evaluados en la EEA Vista Florida durante la campaña 2025, así como describir sus días a madurez. La hipótesis de trabajo fue que, bajo las condiciones del ensayo, los cultivares diferían en rendimiento y en las características del bulbo. Se consideró la duración del ciclo como un criterio complementario para la selección preliminar de materiales.
 
 ## 2. Materiales y métodos
 
