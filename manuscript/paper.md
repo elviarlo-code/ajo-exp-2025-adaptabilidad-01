@@ -66,6 +66,12 @@ Para cada una de las cinco variables cuantitativas se ajustó un modelo aditivo 
 
 El ANOVA detectó diferencias entre cultivares en rendimiento total (*p* = 0,0123) y comercial estimado (*p* = 0,0134). INIA 104 Blanco registró las mayores medias, con 8,82 y 8,68 t/ha, respectivamente. En rendimiento total, INIA 104 Blanco y Ajo Cañetano superaron a Santeño según Tukey. En rendimiento comercial estimado, la única diferencia detectada por pares fue entre INIA 104 Blanco y Santeño. Este último registró 5,29 t/ha de rendimiento total y 4,71 t/ha de rendimiento comercial estimado. Santeño alcanzó la madurez a los 140 DDS y los demás cultivares a los 172 DDS (Tabla 1).
 
+La Figura 1 muestra los rendimientos de las cuatro parcelas de cada cultivar y permite apreciar su dispersión alrededor de la media.
+
+![Rendimiento total y comercial estimado por parcela y cultivar](../figures/rendimiento_ajo_2025.svg)
+
+**Figura 1.** Rendimiento total observado (A) y rendimiento comercial estimado (B) de seis cultivares de ajo en Vista Florida durante 2025. Cada círculo representa una parcela y cada rombo indica la media de los cuatro bloques. Los puntos se desplazan ligeramente en vertical para facilitar su lectura. DDS = días después de la siembra hasta la madurez de cosecha. Las comparaciones de Tukey se presentan en la Tabla 1.
+
 ### 3.2. Características del bulbo
 
 Se detectaron diferencias entre cultivares en peso medio (*p* = 0,000780), ancho (*p* = 0,001929) y longitud (*p* = 0,000040). INIA 104 Blanco registró las mayores medias de los tres rasgos. En peso medio compartió grupo de Tukey con Ajo Chino y Santeño, y en ancho con Ajo Chino. En longitud de bulbo superó a los otros cinco cultivares según Tukey (Tabla 1).
