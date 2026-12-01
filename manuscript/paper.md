@@ -38,7 +38,9 @@ El experimento se realizó en la región Lambayeque, en la costa norte del Perú
 
 El ensayo se sembró el 16 de junio de 2025 en un diseño de bloques completos al azar con seis cultivares (INIA 104 Blanco, Ajo Cañetano, Ajo Chino, Ajo Kiyan, INIA 105 Donajus y Ajo Santeño) y cuatro bloques. Cada bloque incluyó una parcela de cada cultivar, para un total de 24 parcelas de 3 m² según el registro del diseño. La parcela fue la unidad experimental. Los diez bulbos evaluados por parcela constituyeron una submuestra, con 240 bulbos en total. [Registro del diseño](../data/raw/diseno_experimental.csv)
 
-### 2.3. Cosecha y variables evaluadas
+### 2.3. Manejo, cosecha y variables evaluadas
+
+Las parcelas recibieron el mismo manejo de preparación del suelo, siembra, riego, fertilización y control fitosanitario.
 
 Cada cultivar se cosechó al alcanzar la madurez, determinada en campo por la formación de los dientes del bulbo y su separación visible entre sí. La duración del ciclo se expresó en días después de la siembra (DDS).
 
