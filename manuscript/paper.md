@@ -96,7 +96,7 @@ El rendimiento total se calculó sumando el peso de los diez bulbos de la submue
 
 Para el rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho y la longitud del bulbo se ajustaron modelos aditivos con efectos de cultivar y bloque. La unidad experimental fue la parcela, con cuatro repeticiones por cultivar y 24 observaciones por variable. Para los tres rasgos del bulbo se utilizó la media de los diez bulbos evaluados en cada parcela. El efecto global de cultivar se evaluó mediante la prueba *F* del ANOVA (5 grados de libertad para cultivar, 3 para bloque y 15 para el error residual).
 
-Para cada variable se estimaron las 15 diferencias de medias entre pares de cultivares y sus intervalos de confianza simultáneos del 95 % (IC) mediante el procedimiento de Tukey, con el cuadrado medio residual del modelo. El ajuste por comparaciones múltiples se aplicó por separado a cada variable. Se examinó la dispersión de los residuos frente a los valores ajustados y su aproximación a la normalidad mediante gráficos Q–Q. Los días desde la siembra hasta la madurez de cosecha se resumieron por cultivar. [Script del análisis](../scripts/analisis_articulo_2025.py) · [Diagnóstico de residuos](../results/diagnostico_residuos_2025.svg)
+Para cada variable se estimaron las 15 diferencias de medias entre pares de cultivares y sus intervalos de confianza simultáneos del 95 % (IC) mediante el procedimiento de Tukey, con el cuadrado medio residual del modelo. El ajuste por comparaciones múltiples se aplicó por separado a cada variable. Se examinó la dispersión de los residuos frente a los valores ajustados y su aproximación a la normalidad mediante gráficos Q–Q. Los días desde la siembra hasta la madurez de cosecha se resumieron por cultivar. Los diagnósticos por variable se presentan en la Figura S1 del material suplementario. [Script del análisis](../scripts/analisis_articulo_2025.py) · [Diagnóstico de residuos](../results/diagnostico_residuos_2025.svg)
 
 ## 3. Resultados
 
@@ -111,6 +111,10 @@ La Figura 1 muestra los rendimientos de las cuatro parcelas de cada cultivar y p
 ![Rendimiento total y comercial estimado por parcela y cultivar](../figures/rendimiento_ajo_2025.svg)
 
 **Figura 1.** Rendimiento total observado (A) y rendimiento comercial estimado (B) de seis cultivares de ajo en Vista Florida durante 2025. Cada círculo representa una parcela y cada rombo indica la media de los cuatro bloques. Los puntos se desplazan ligeramente en vertical para facilitar su lectura. DDS = días después de la siembra hasta la madurez de cosecha. Las comparaciones de Tukey se presentan en la Tabla 1.
+
+![Intervalos simultáneos de Tukey para los 15 pares de cultivares, en rendimiento total y comercial estimado](../figures/tukey_rendimiento_2025.svg)
+
+**Figura 2.** Diferencias de rendimiento entre cultivares en Vista Florida, 2025. Cada punto representa la media del primer cultivar menos la del segundo. La línea horizontal es el intervalo de confianza simultáneo del 95 % de Tukey para esa diferencia, ajustado por las 15 comparaciones dentro de cada panel. Los intervalos que quedan por completo a un lado del cero se destacan en verde.
 
 ### 3.2. Características del bulbo
 
@@ -180,3 +184,10 @@ Santeño alcanzó la madurez 32 días antes que los otros cultivares. El desempe
 - Singh, R. K., Dwivedi, S. V., Kumar, M., Priyadarsini, S., & Singh, S. (2025). Genetic variability studies based on agro-morphological and quality traits in Indian garlic clones under the Bundelkhand region. *New Zealand Journal of Crop and Horticultural Science*, 53, 2285–2302. https://doi.org/10.1080/01140671.2025.2461525
 - Volk, G. M., & Stern, D. (2009). Phenotypic characteristics of ten garlic cultivars grown at different North American locations. *HortScience*, 44(5), 1238–1247. https://doi.org/10.21273/HORTSCI.44.5.1238
 - Wu, C., et al. (2016). Response of garlic (*Allium sativum* L.) bolting and bulbing to temperature and photoperiod treatments. *Biology Open*, 5(4), 507–518. https://doi.org/10.1242/bio.016444
+
+
+## Material suplementario
+
+![Diagnóstico de las cinco variables: residuos frente a valores ajustados y gráficos Q–Q](../results/diagnostico_residuos_2025.svg)
+
+**Figura S1.** Diagnóstico de los modelos de bloques completos al azar. Cada fila corresponde a una variable. El panel izquierdo muestra los residuos de las 24 parcelas frente a los valores ajustados y permite examinar cambios en la dispersión. El panel derecho compara los residuos ordenados con los cuantiles de una distribución normal.
