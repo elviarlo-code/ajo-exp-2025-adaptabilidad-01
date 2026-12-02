@@ -46,14 +46,16 @@ def analyze(frame, column, label):
     print(f"Shapiro–Wilk de residuos (orientativo), p = {p_shapiro:.4f}")
     print(means.to_string(float_format=lambda value: f"{value:.3f}"))
     print("Contrastes Tukey, diferencia, IC simultáneo 95 % y p ajustado")
+    contrasts = []
     for first, second in combinations(means.index, 2):
         diff = means[first] - means[second]
         p_adjusted = studentized_range.sf(abs(diff) / scale, n_cultivars, df_error)
         lower, upper = diff - margin, diff + margin
+        contrasts.append((first, second, diff, lower, upper))
         print(f"{first} / {second}\t{diff:.3f}\t[{lower:.3f}, {upper:.3f}]\t{p_adjusted:.6f}")
 
     fitted = values - residuals
-    return label, fitted.to_numpy().ravel(), residuals.to_numpy().ravel()
+    return (label, fitted.to_numpy().ravel(), residuals.to_numpy().ravel()), contrasts
 
 
 def plot_diagnostics(diagnostics, output):
@@ -81,15 +83,48 @@ def plot_diagnostics(diagnostics, output):
     plt.close(fig)
 
 
+def plot_tukey(panels, output):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    names = {"AJO CANETANO": "Cañetano", "AJO CHINO": "Chino",
+             "AJO KIYAN": "Kiyan", "AJO SANTENO": "Santeño",
+             "INIA 104 BLANCO": "INIA 104 Blanco", "INIA 105 DONAJUS": "INIA 105 Donajus"}
+    fig, axes = plt.subplots(1, 2, sharex=True, sharey=True,
+                             figsize=(11, 7), layout="constrained")
+    for axis, (label, rows) in zip(axes, panels, strict=True):
+        axis.axvline(0, color="0.4", linestyle="--", linewidth=1)
+        labels = []
+        for y, (first, second, diff, low, high) in enumerate(rows):
+            labels.append(f"{names[first]} − {names[second]}")
+            color = "#00695c" if low > 0 or high < 0 else "#535e69"
+            axis.plot([low, high], [y, y], color=color, linewidth=1.6)
+            axis.plot(diff, y, "o", color=color, markersize=5)
+        axis.set_yticks(range(len(labels)), labels)
+        axis.set_title(label.replace(" (t/ha)", ""), fontsize=12)
+        axis.set_xlabel("Diferencia de medias (t/ha)")
+        axis.grid(axis="y", alpha=0.14)
+        axis.set_axisbelow(True)
+    axes[0].invert_yaxis()
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with plt.rc_context({"svg.fonttype": "none"}):
+        fig.savefig(output)
+    plt.close(fig)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
     parser.add_argument("--diagnostics", type=Path, help="Ruta de salida del gráfico (SVG, PNG o PDF)")
+    parser.add_argument("--tukey", type=Path, help="Gráfico de contrastes de rendimiento")
     args = parser.parse_args()
     frame = pd.read_csv(args.input)
-    diagnostics = [analyze(frame, column, label) for column, label in RESPONSES.items()]
+    analyses = [analyze(frame, column, label) for column, label in RESPONSES.items()]
     if args.diagnostics:
-        plot_diagnostics(diagnostics, args.diagnostics)
+        plot_diagnostics([diagnostic for diagnostic, _ in analyses], args.diagnostics)
+    if args.tukey:
+        plot_tukey([(diag[0], rows) for diag, rows in analyses[:2]], args.tukey)
 
 
 if __name__ == "__main__":
