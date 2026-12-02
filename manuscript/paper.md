@@ -59,9 +59,22 @@ El experimento se realizó en la región Lambayeque, en la costa norte del Perú
 
 *Fuente: LABSAF Vista Florida, informe de ensayo n.º 010660-25, muestra SU013-VF-25. La conductividad eléctrica se expresa en dS/m (120,0 mS/m en el informe original). El laboratorio identifica los métodos de conductividad eléctrica y nitrógeno como no acreditados por INACAL-DA.*
 
-<!-- Pendiente: incorporar los registros de temperatura y precipitación de la campaña 2025 e indicar su fuente. -->
+La estación Davis de la EEA Vista Florida registró datos meteorológicos a intervalos de cinco minutos. Entre la siembra (16 de junio) y la última cosecha (5 de diciembre de 2025), se obtuvieron series diarias completas en 71 de los 173 días (41,0 %). La cobertura fue mayor en octubre (26 de 31 días). Los primeros 63 días del ensayo carecieron de registros. Los promedios y acumulados del cuadro describen únicamente los días con cobertura completa.
 
-[PENDIENTE: completar información específica de temperatura, precipitación, tipo de suelo y características fisicoquímicas del sitio experimental.]
+**Condiciones meteorológicas por mes durante los días con registros completos del ensayo de ajo en Vista Florida, 2025.**
+
+| Mes | Días completos / días del ensayo | T media | T mínima media | T máxima media | HR media | Precipitación acumulada en días completos |
+|---|---:|---:|---:|---:|---:|---:|
+| Junio | 0/15 | — | — | — | — | — |
+| Julio | 0/31 | — | — | — | — | — |
+| Agosto | 11/31 | 19,2 | 15,5 | 25,3 | 80,5 | 0,0 |
+| Septiembre | 19/30 | 19,5 | 15,8 | 26,2 | 80,9 | 0,0 |
+| Octubre | 26/31 | 20,0 | 16,6 | 26,2 | 80,9 | 3,6 |
+| Noviembre | 13/30 | 20,8 | 16,9 | 26,7 | 78,9 | 5,0 |
+| Diciembre | 2/5 | 20,8 | 17,4 | 25,9 | 81,1 | 0,0 |
+| Días observados en toda la campaña | 71/173 | 19,9 | 16,3 | 26,2 | 80,5 | 8,6 |
+
+*Las temperaturas (T) y la humedad relativa (HR) son promedios de los valores diarios. Las columnas de mínima y máxima promedian los extremos diarios. La precipitación suma los registros de los días completos. El guion indica ausencia de días completos. Unidades provisionales de interpretación: °C, % y mm, respectivamente, pendientes de confirmación en la configuración de la estación. Fuente: [serie diaria de la estación Davis](../data/processed/clima_diario_ajo_2025.csv).*
 
 ### 2.2. Material vegetal y diseño experimental
 
