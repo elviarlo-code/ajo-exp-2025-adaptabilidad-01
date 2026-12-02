@@ -41,6 +41,7 @@ El objetivo fue comparar el rendimiento total, el rendimiento comercial estimado
 ### 2.1. Área de estudio
 
 El experimento se realizó en la región Lambayeque, en la costa norte del Perú, dentro de un sistema agrícola bajo riego representativo de la zona. De acuerdo con la documentación del repositorio, el sitio experimental corresponde a la Estación Experimental Agraria Vista Florida del INIA. El ambiente se caracteriza de forma general por clima árido a semiárido, baja precipitación anual y alta radiación solar.
+El ensayo se instaló en el lote 2.1 de la Estación Experimental Agraria Vista Florida, en Picsi, Lambayeque. Para caracterizar el suelo se utilizó el análisis de una muestra del lote recolectada el 23 de enero de 2025, antes de la instalación del ensayo. El suelo presentó textura franca, pH de 7,6 y conductividad eléctrica del extracto de saturación de 1,20 dS/m. El contenido de materia orgánica fue de 1,3 %, con 11,0 mg/kg de fósforo disponible y 321,4 mg/kg de potasio disponible (LABSAF Vista Florida, informe de ensayo n.º 010660-25, muestra SU013-VF-25).
 
 [PENDIENTE: completar información específica de temperatura, precipitación, tipo de suelo y características fisicoquímicas del sitio experimental.]
 
