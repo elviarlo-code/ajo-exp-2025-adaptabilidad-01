@@ -94,13 +94,17 @@ El rendimiento total se calculó sumando el peso de los diez bulbos de la submue
 
 ### 2.4. Análisis estadístico
 
-Para cada una de las cinco variables cuantitativas se ajustó un modelo aditivo con cultivar y bloque, usando una observación por parcela. El efecto global de cultivar se evaluó mediante ANOVA con 5 grados de libertad para cultivar y 15 para el error. Las comparaciones por pares se realizaron mediante Tukey al 5 %, usando el cuadrado medio residual del mismo modelo. Se examinaron los gráficos de residuos frente a valores ajustados y los gráficos Q–Q. Los días a madurez se resumieron descriptivamente. [Script del análisis](../scripts/analisis_articulo_2025.py) · [Diagnóstico de residuos](../results/diagnostico_residuos_2025.svg)
+Para el rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho y la longitud del bulbo se ajustaron modelos aditivos con efectos de cultivar y bloque. La unidad experimental fue la parcela, con cuatro repeticiones por cultivar y 24 observaciones por variable. Para los tres rasgos del bulbo se utilizó la media de los diez bulbos evaluados en cada parcela. El efecto global de cultivar se evaluó mediante la prueba *F* del ANOVA (5 grados de libertad para cultivar, 3 para bloque y 15 para el error residual).
+
+Para cada variable se estimaron las 15 diferencias de medias entre pares de cultivares y sus intervalos de confianza simultáneos del 95 % (IC) mediante el procedimiento de Tukey, con el cuadrado medio residual del modelo. El ajuste por comparaciones múltiples se aplicó por separado a cada variable. Se examinó la dispersión de los residuos frente a los valores ajustados y su aproximación a la normalidad mediante gráficos Q–Q. Los días desde la siembra hasta la madurez de cosecha se resumieron por cultivar. [Script del análisis](../scripts/analisis_articulo_2025.py) · [Diagnóstico de residuos](../results/diagnostico_residuos_2025.svg)
 
 ## 3. Resultados
 
 ### 3.1. Rendimiento y madurez
 
-El ANOVA detectó diferencias entre cultivares en rendimiento total (*p* = 0,0123) y comercial estimado (*p* = 0,0134). INIA 104 Blanco registró las mayores medias, con 8,82 y 8,68 t/ha, respectivamente. En rendimiento total, INIA 104 Blanco y Ajo Cañetano superaron a Santeño según Tukey. En rendimiento comercial estimado, la única diferencia detectada por pares fue entre INIA 104 Blanco y Santeño. Este último registró 5,29 t/ha de rendimiento total y 4,71 t/ha de rendimiento comercial estimado. Santeño alcanzó la madurez a los 140 DDS y los demás cultivares a los 172 DDS (Tabla 1).
+El rendimiento total difirió entre cultivares (*p* = 0,0123). INIA 104 Blanco produjo 8,82 t/ha y Santeño 5,29 t/ha, con una diferencia de 3,53 t/ha (IC de 0,86 a 6,19 t/ha). Ajo Cañetano también superó a Santeño en rendimiento total (diferencia de 2,695 t/ha, IC de 0,030 a 5,359 t/ha). La diferencia entre INIA 104 Blanco y Ajo Cañetano fue de 0,83 t/ha (IC de −1,83 a 3,50 t/ha), por lo que el ensayo dejó sin resolver cuál de ambos cultivares tuvo mayor rendimiento total.
+
+El rendimiento comercial estimado también difirió entre cultivares (*p* = 0,0134). La única diferencia detectada por Tukey fue entre INIA 104 Blanco (8,68 t/ha) y Santeño (4,71 t/ha), con una ventaja de 3,97 t/ha (IC de 0,66 a 7,27 t/ha). Santeño alcanzó la madurez a los 140 DDS y los otros cinco cultivares a los 172 DDS (Tabla 1).
 
 La Figura 1 muestra los rendimientos de las cuatro parcelas de cada cultivar y permite apreciar su dispersión alrededor de la media.
 
