@@ -80,6 +80,10 @@ La estación Davis de la EEA Vista Florida registró datos meteorológicos a int
 
 El ensayo se sembró el 16 de junio de 2025 en un diseño de bloques completos al azar con seis cultivares (INIA 104 Blanco, Ajo Cañetano, Ajo Chino, Ajo Kiyan, INIA 105 Donajus y Ajo Santeño) y cuatro bloques. Cada bloque incluyó una parcela de cada cultivar, para un total de 24 parcelas de 3 m² según el registro del diseño. La parcela fue la unidad experimental. Los diez bulbos evaluados por parcela constituyeron una submuestra, con 240 bulbos en total. [Registro del diseño](../data/raw/diseno_experimental.csv)
 
+![Distribución de las 24 parcelas en cuatro bloques, con los códigos de parcela y tratamiento](../figures/diseno_experimental_ajo_2025.png)
+
+**Distribución de los seis cultivares en el ensayo de ajo de Vista Florida, campaña 2025.** Cada rótulo combina el número de parcela y el código del cultivar. Por ejemplo, 101 – T5 identifica la primera parcela del bloque 1, sembrada con Santeño. Los tratamientos fueron T1 (INIA 105 Donajus), T2 (INIA 104 Blanco), T3 (Ajo Chino), T4 (Ajo Kiyan), T5 (Ajo Santeño) y T6 (Ajo Cañetano). [Plano original en PDF](../protocols/diseno_experimental_ajo_2025.pdf)
+
 ### 2.3. Manejo, cosecha y variables evaluadas
 
 Las parcelas recibieron el mismo manejo de preparación del suelo, siembra, riego, fertilización y control fitosanitario.
