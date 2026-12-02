@@ -40,8 +40,26 @@ El objetivo fue comparar el rendimiento total, el rendimiento comercial estimado
 
 ### 2.1. Área de estudio
 
-El experimento se realizó en la región Lambayeque, en la costa norte del Perú, dentro de un sistema agrícola bajo riego representativo de la zona. De acuerdo con la documentación del repositorio, el sitio experimental corresponde a la Estación Experimental Agraria Vista Florida del INIA. El ambiente se caracteriza de forma general por clima árido a semiárido, baja precipitación anual y alta radiación solar.
-El ensayo se instaló en el lote 2.1 de la Estación Experimental Agraria Vista Florida, en Picsi, Lambayeque. Para caracterizar el suelo se utilizó el análisis de una muestra del lote recolectada el 23 de enero de 2025, antes de la instalación del ensayo. El suelo presentó textura franca, pH de 7,6 y conductividad eléctrica del extracto de saturación de 1,20 dS/m. El contenido de materia orgánica fue de 1,3 %, con 11,0 mg/kg de fósforo disponible y 321,4 mg/kg de potasio disponible (LABSAF Vista Florida, informe de ensayo n.º 010660-25, muestra SU013-VF-25).
+El experimento se realizó en la región Lambayeque, en la costa norte del Perú, dentro de un sistema agrícola bajo riego representativo de la zona. El sitio experimental corresponde a la Estación Experimental Agraria Vista Florida del INIA. El ambiente se caracteriza de forma general por clima árido a semiárido, baja precipitación anual y alta radiación solar. El ensayo se instaló en el lote 2.1 de la Estación Experimental Agraria Vista Florida del INIA, en el distrito de Picsi, provincia de Chiclayo, región Lambayeque, en la costa norte del Perú. Para caracterizar el suelo del sitio experimental, se utilizó una muestra del lote recolectada el 23 de enero de 2025, antes de la siembra. Las propiedades físicas y químicas de la muestra se presentan en la tabla siguiente.
+
+**Propiedades físicas y químicas del suelo del lote 2.1 de la EEA Vista Florida, antes de la siembra de ajo en 2025.**
+
+| Propiedad | Unidad | Resultado |
+|---|---|---:|
+| Arena | % | 42,9 |
+| Limo | % | 30,2 |
+| Arcilla | % | 26,9 |
+| Clase textural | — | Franca |
+| pH | — | 7,6 |
+| Conductividad eléctrica del extracto de saturación | dS/m | 1,20 |
+| Materia orgánica | % | 1,3 |
+| Nitrógeno estimado a partir de la materia orgánica | mg/g | 0,7 |
+| Fósforo disponible | mg/kg | 11,0 |
+| Potasio disponible | mg/kg | 321,4 |
+
+*Fuente: LABSAF Vista Florida, informe de ensayo n.º 010660-25, muestra SU013-VF-25. La conductividad eléctrica se expresa en dS/m (120,0 mS/m en el informe original). El laboratorio identifica los métodos de conductividad eléctrica y nitrógeno como no acreditados por INACAL-DA.*
+
+<!-- Pendiente: incorporar los registros de temperatura y precipitación de la campaña 2025 e indicar su fuente. -->
 
 [PENDIENTE: completar información específica de temperatura, precipitación, tipo de suelo y características fisicoquímicas del sitio experimental.]
 
