@@ -16,11 +16,11 @@ Se recalculó el efecto global de cultivar con el modelo aditivo `respuesta ~ bl
 
 | Variable | p con seis cultivares | p con cinco cultivares |
 |---|---:|---:|
-| Rendimiento total | 0,012273 | 0,230080 |
-| Rendimiento comercial estimado | 0,013372 | 0,109385 |
-| Peso medio de bulbo | 0,000780 | 0,000426 |
-| Ancho de bulbo | 0,001929 | 0,000623 |
-| Longitud de bulbo | 0,000040 | 0,000716 |
+| Rendimiento total | 0,013823 | 0,241490 |
+| Rendimiento comercial estimado | 0,009754 | 0,087922 |
+| Peso medio de bulbo | 0,001013 | 0,000638 |
+| Ancho de bulbo | 0,002072 | 0,000807 |
+| Longitud de bulbo | 0,000029 | 0,000536 |
 
 La conclusión global sobre rendimiento cambia al incluir T5. Santeño promedió 5,29 t/ha de rendimiento total y 4,71 t/ha de rendimiento comercial estimado. INIA 104 Blanco registró 8,82 y 8,68 t/ha, respectivamente. 
 
@@ -33,7 +33,7 @@ La conclusión global sobre rendimiento cambia al incluir T5. Santeño promedió
 
 ## Contrastes del análisis principal
 
-El script `python scripts/analisis_articulo_2025.py` recalcula el ANOVA y los contrastes de Tukey desde el error residual del modelo en bloques. La comparación INIA 104 Blanco menos Ajo Santeño dio 3,53 t/ha en rendimiento total (IC simultáneo del 95 % de 0,86 a 6,19; p ajustado = 0,0068) y 3,97 t/ha en rendimiento comercial estimado (IC de 0,66 a 7,27; p ajustado = 0,0146). Santeño alcanzó la madurez 32 días antes en esta campaña. El script incluye Shapiro–Wilk como diagnóstico orientativo. 
+El script `python scripts/analisis_articulo_2025.py` recalcula el ANOVA y los contrastes de Tukey desde el error residual del modelo en bloques. La comparación INIA 104 Blanco menos Ajo Santeño dio 3,53 t/ha en rendimiento total (IC simultáneo del 95 % de 0,81 a 6,25; p ajustado = 0,0080) y 3,97 t/ha en rendimiento comercial estimado (IC de 0,84 a 7,09; p ajustado = 0,0095). Santeño alcanzó la madurez 32 días antes en esta campaña. El script incluye Shapiro–Wilk como diagnóstico orientativo. 
 
 ## Diagnóstico gráfico de residuos
 
@@ -44,3 +44,7 @@ Para reproducir la figura, ejecutar desde la raíz del repositorio:
 ```bash
 python scripts/analisis_articulo_2025.py --diagnostics results/diagnostico_residuos_2025.svg
 ```
+
+## Corrección documentada de la parcela 406 (3 de diciembre de 2026)
+
+El responsable cotejó el cuaderno físico. Las diez mediciones biométricas repetidas correspondían a la parcela 102. Se sustituyeron en la 406 los registros de bulbo y sus descriptores, conservando los registros vegetativos. El cotejo final confirmó 51,93 mm de ancho en 406-1, 44,37 mm de longitud en 406-3 y 38,0 g y 39,11 mm de longitud en 406-4. Los anchos 50,37 y 54,68 mm de 102-4 y 102-6 coincidían con la base. La submuestra de 406 sumó 478,5 g, con nueve bulbos comerciales (425,5 g). Se regeneraron las variables por parcela y los resultados y figuras del análisis en seis cultivares.

@@ -102,9 +102,9 @@ Para cada variable se estimaron las 15 diferencias de medias entre pares de cult
 
 ### 3.1. Rendimiento y madurez
 
-El rendimiento total difirió entre cultivares (*p* = 0,0123). INIA 104 Blanco produjo 8,82 t/ha y Santeño 5,29 t/ha, con una diferencia de 3,53 t/ha (IC de 0,86 a 6,19 t/ha). Ajo Cañetano también superó a Santeño en rendimiento total (diferencia de 2,695 t/ha, IC de 0,030 a 5,359 t/ha). La diferencia entre INIA 104 Blanco y Ajo Cañetano fue de 0,83 t/ha (IC de −1,83 a 3,50 t/ha), por lo que el ensayo dejó sin resolver cuál de ambos cultivares tuvo mayor rendimiento total.
+El rendimiento total difirió entre cultivares (*p* = 0,0138). INIA 104 Blanco produjo 8,82 t/ha y Santeño 5,29 t/ha, con una diferencia de 3,53 t/ha (IC de 0,81 a 6,25 t/ha). Ajo Cañetano también superó a Santeño en rendimiento total (diferencia de 2,749 t/ha, IC de 0,028 a 5,469 t/ha). La diferencia entre INIA 104 Blanco y Ajo Cañetano fue de 0,78 t/ha (IC de −1,94 a 3,50 t/ha), por lo que el ensayo dejó sin resolver cuál de ambos cultivares tuvo mayor rendimiento total.
 
-El rendimiento comercial estimado también difirió entre cultivares (*p* = 0,0134). La única diferencia detectada por Tukey fue entre INIA 104 Blanco (8,68 t/ha) y Santeño (4,71 t/ha), con una ventaja de 3,97 t/ha (IC de 0,66 a 7,27 t/ha). Santeño alcanzó la madurez a los 140 DDS y los otros cinco cultivares a los 172 DDS (Tabla 1).
+El rendimiento comercial estimado también difirió entre cultivares (*p* = 0,0098). La única diferencia detectada por Tukey fue entre INIA 104 Blanco (8,68 t/ha) y Santeño (4,71 t/ha), con una ventaja de 3,97 t/ha (IC de 0,84 a 7,09 t/ha). Santeño alcanzó la madurez a los 140 DDS y los otros cinco cultivares a los 172 DDS (Tabla 1).
 
 La Figura 1 muestra los rendimientos de las cuatro parcelas de cada cultivar y permite apreciar su dispersión alrededor de la media.
 
@@ -118,20 +118,20 @@ La Figura 1 muestra los rendimientos de las cuatro parcelas de cada cultivar y p
 
 ### 3.2. Características del bulbo
 
-Se detectaron diferencias entre cultivares en peso medio (*p* = 0,000780), ancho (*p* = 0,001929) y longitud (*p* = 0,000040). INIA 104 Blanco registró las mayores medias de los tres rasgos. En peso medio compartió grupo de Tukey con Ajo Chino y Santeño, y en ancho con Ajo Chino. En longitud de bulbo superó a los otros cinco cultivares según Tukey (Tabla 1).
+Se detectaron diferencias entre cultivares en peso medio (*p* = 0,001013), ancho (*p* = 0,002072) y longitud (*p* = 0,000029). INIA 104 Blanco registró las mayores medias de los tres rasgos. En peso medio compartió grupo de Tukey con Ajo Chino y Santeño, y en ancho con Ajo Chino. En longitud de bulbo superó a los otros cinco cultivares según Tukey (Tabla 1).
 
 **Tabla 1. Rendimiento, características del bulbo y madurez de seis cultivares de ajo en la EEA Vista Florida, campaña 2025**
 
 | Cultivar | Rendimiento total (t/ha) | Rendimiento comercial estimado (t/ha) | Peso medio del bulbo (g) | Ancho del bulbo (mm) | Longitud del bulbo (mm) | Madurez (DDS) |
 |---|---:|---:|---:|---:|---:|---:|
 | INIA 104 Blanco | 8,82 a | 8,68 a | 64,16 a | 60,79 a | 49,79 a | 172 |
-| Ajo Cañetano | 7,99 a | 7,66 ab | 43,03 bc | 52,49 b | 41,75 bc | 172 |
+| Ajo Cañetano | 8,04 a | 7,44 ab | 44,65 bc | 52,88 b | 42,49 bc | 172 |
 | Ajo Chino | 7,71 ab | 7,71 ab | 58,89 ab | 56,16 ab | 44,13 b | 172 |
 | Ajo Kiyan | 7,04 ab | 5,78 ab | 47,68 bc | 50,64 b | 40,68 bc | 172 |
 | INIA 105 Donajus | 6,81 ab | 6,12 ab | 38,76 c | 49,83 b | 39,52 bc | 172 |
 | Ajo Santeño | 5,29 b | 4,71 b | 56,70 ab | 51,08 b | 37,38 c | 140 |
-| *F* del efecto de cultivar (5, 15 gl) | 4,327 | 4,233 | 7,948 | 6,616 | 13,632 | — |
-| *p* del efecto de cultivar | 0,012273 | 0,013372 | 0,000780 | 0,001929 | 0,000040 | — |
+| *F* del efecto de cultivar (5, 15 gl) | 4,197 | 4,584 | 7,548 | 6,518 | 14,394 | — |
+| *p* del efecto de cultivar | 0,013823 | 0,009754 | 0,001013 | 0,002072 | 0,000029 | — |
 
 Las medias se calcularon a partir de cuatro parcelas por cultivar. Dentro de cada columna, los cultivares que comparten alguna letra no presentaron diferencias detectables según Tukey al 5 %, con el error residual del ANOVA en bloques. Las letras se interpretan por separado para cada variable. DDS = días después de la siembra. La duración a madurez se presenta de forma descriptiva. El rendimiento comercial de la parcela se estimó a partir de la proporción comercial en peso de la submuestra.
 
@@ -139,13 +139,13 @@ Las medias se calcularon a partir de cuatro parcelas por cultivar. Dentro de cad
 
 ## 4. Discusión
 
-En Vista Florida, INIA 104 Blanco produjo 3,53 t/ha más que Santeño en rendimiento total (intervalo de confianza simultáneo del 95 % de Tukey de 0,86 a 6,19 t/ha). La diferencia tiene interés para la selección local, aunque la amplitud del intervalo deja abierta la magnitud de la ventaja en estas condiciones. Ajo Cañetano también superó a Santeño en rendimiento total. Las comparaciones de INIA 104 Blanco con Ajo Cañetano y Ajo Chino dejaron sin resolver el orden entre estos materiales. Con cuatro parcelas por cultivar, los tres merecen continuar en evaluación cuando el criterio de selección es la producción por superficie.
+En Vista Florida, INIA 104 Blanco produjo 3,53 t/ha más que Santeño en rendimiento total (intervalo de confianza simultáneo del 95 % de Tukey de 0,81 a 6,25 t/ha). La diferencia tiene interés para la selección local, aunque la amplitud del intervalo deja abierta la magnitud de la ventaja en estas condiciones. Ajo Cañetano también superó a Santeño en rendimiento total. Las comparaciones de INIA 104 Blanco con Ajo Cañetano y Ajo Chino dejaron sin resolver el orden entre estos materiales. Con cuatro parcelas por cultivar, los tres merecen continuar en evaluación cuando el criterio de selección es la producción por superficie.
 
 El antecedente peruano más directamente comparable es el ensayo de Acosta Prada (2020) en la EEA Donoso, Huaral. Entre nueve cultivares precoces evaluados en cuatro bloques, Ajo Chino alcanzó 19,68 t/ha y un diámetro ecuatorial medio de 54,6 mm. En Vista Florida, el material registrado con ese nombre produjo 7,71 t/ha con un ancho medio de 56,16 mm. Así, dimensiones transversales próximas coexistieron con rendimientos por hectárea muy distintos. La comparación ilustra la dificultad de anticipar la producción a partir del calibre individual. La identidad clonal de ambos lotes y las diferencias de manejo y población cosechada requerirían documentación para explicar la distancia entre ensayos.
 
 Dentro de Vista Florida también se distinguieron el tamaño individual y la producción de la parcela. Santeño compartió grupo de Tukey con INIA 104 Blanco para peso medio (56,70 y 64,16 g, respectivamente), aunque sus bulbos fueron más cortos (37,38 frente a 49,79 mm) y su rendimiento total fue menor. El peso medio describe los diez bulbos muestreados en cada parcela, mientras que el rendimiento incorpora toda la cosecha del área útil. Castellanos et al. (2004) mostraron experimentalmente que la densidad de plantación modifica el rendimiento y la distribución de calibres en ajo. En Vista Florida, contar los bulbos efectivamente cosechados por metro cuadrado habría permitido evaluar cuánto contribuyó ese componente a la diferencia entre cultivares.
 
-Para el rendimiento comercial estimado, la ventaja de INIA 104 Blanco sobre Santeño fue de 3,97 t/ha (intervalo simultáneo del 95 % de 0,66 a 7,27 t/ha). Fue la única diferencia entre pares respaldada por Tukey para esta variable. Su interpretación depende del procedimiento de clasificación. En cada parcela se aplicó al resto de la cosecha la fracción comercial en peso de diez bulbos. Por ello, la distribución de tamaños de la submuestra influye en la estimación, especialmente cuando dos medias son cercanas. El pesaje directo por clase comercial en toda el área útil permitiría distinguir cuánto de una ventaja productiva se conserva después de clasificar los bulbos.
+Para el rendimiento comercial estimado, la ventaja de INIA 104 Blanco sobre Santeño fue de 3,97 t/ha (intervalo simultáneo del 95 % de 0,84 a 7,09 t/ha). Fue la única diferencia entre pares respaldada por Tukey para esta variable. Su interpretación depende del procedimiento de clasificación. En cada parcela se aplicó al resto de la cosecha la fracción comercial en peso de diez bulbos. Por ello, la distribución de tamaños de la submuestra influye en la estimación, especialmente cuando dos medias son cercanas. El pesaje directo por clase comercial en toda el área útil permitiría distinguir cuánto de una ventaja productiva se conserva después de clasificar los bulbos.
 
 La precocidad aporta un criterio de selección diferente. Santeño alcanzó la formación y separación de dientes a los 140 días después de la siembra, 32 días antes que los otros cinco materiales. En el ambiente semiárido de baja altitud de Mossoró, Brasil, Pereira et al. (2025) también registraron fechas de cosecha diferenciadas. Allí, ‘Inhumas Casca Roxa’ se cosechó a los 120 y 115 días en dos campañas y produjo 6,49 y 6,48 t/ha, respectivamente, entre los mayores rendimientos del ensayo. Este antecedente muestra que un material temprano puede destacar en producción dentro de su ambiente. En Lambayeque, precocidad y menor rendimiento coincidieron en Santeño durante 2025. Como cada cultivar se cosechó al alcanzar su madurez, el diseño impide aislar el efecto de la duración del ciclo. Para un productor que debe liberar el terreno en una fecha determinada, esos 32 días constituyen una diferencia agronómica cuya valoración económica queda abierta.
 
