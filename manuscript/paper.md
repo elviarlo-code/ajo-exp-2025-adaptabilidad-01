@@ -96,7 +96,7 @@ El rendimiento total se calculó sumando el peso de los diez bulbos de la submue
 
 Para el rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho, la longitud y el número de dientes por bulbo se ajustaron modelos aditivos con efectos de cultivar y bloque. La unidad experimental fue la parcela, con cuatro repeticiones por cultivar y 24 observaciones por variable. Para los cuatro rasgos del bulbo se utilizó la media de los diez bulbos evaluados en cada parcela. El efecto global de cultivar se evaluó mediante la prueba *F* del ANOVA (5 grados de libertad para cultivar, 3 para bloque y 15 para el error residual).
 
-Para cada variable se estimaron las 15 diferencias de medias entre pares de cultivares y sus intervalos de confianza simultáneos del 95 % (IC) mediante el procedimiento de Tukey, con el cuadrado medio residual del modelo. El ajuste por comparaciones múltiples se aplicó por separado a cada variable. Se examinó la dispersión de los residuos frente a los valores ajustados y su aproximación a la normalidad mediante gráficos Q–Q. Los días desde la siembra hasta la madurez de cosecha se resumieron por cultivar. Los diagnósticos por variable se presentan en la Figura S1 del material suplementario. [Script del análisis](../scripts/analisis_articulo_2025.py) · [Diagnóstico de residuos](../results/diagnostico_residuos_2025.svg)
+Para cada variable se estimaron las 15 diferencias de medias entre pares de cultivares y sus intervalos de confianza simultáneos del 95 % (IC) mediante el procedimiento de Tukey, con el cuadrado medio residual del modelo. El ajuste por comparaciones múltiples se aplicó por separado a cada variable. Se examinó la dispersión de los residuos frente a los valores ajustados y su aproximación a la normalidad mediante gráficos Q–Q. Los días desde la siembra hasta la madurez de cosecha se resumieron por cultivar. Los diagnósticos por variable se presentan en la Figura 4 de la sección 3.5. [Script del análisis](../scripts/analisis_articulo_2025.py) · [Diagnóstico de residuos](../results/diagnostico_residuos_2025.svg)
 
 El ACP exploratorio utilizó una observación por parcela y cinco variables: rendimiento total, peso, ancho, longitud y número de dientes por bulbo. Para cada variable se restó la media del bloque y se dividió por la desviación estándar de los 24 valores centrados. Se aplicó una descomposición en valores singulares y se interpretaron los dos primeros componentes mediante sus correlaciones con las variables y las posiciones de las parcelas y de las medias de cada cultivar. El rendimiento comercial estimado y las clases de calibre se describieron por separado porque su cálculo incorpora información de peso o ancho. [Procesamiento del ACP y los calibres](../scripts/perfiles_ajo_2025.py)
 
@@ -164,6 +164,13 @@ El primer componente explicó el 52,6 % de la variación y presentó sus mayores
 
 **Figura 3.** ACP de 24 parcelas después de centrar las variables por bloque y estandarizarlas. Los símbolos pequeños representan parcelas y los grandes con borde negro, la media de cada cultivar. Las barras indican la dirección e intensidad de la correlación de cada rasgo con CP1 y CP2.
 
+### 3.5. Diagnóstico de residuos
+
+
+![Diagnóstico de las seis variables: residuos frente a valores ajustados y gráficos Q–Q](../results/diagnostico_residuos_2025.svg)
+
+**Figura 4.** Diagnóstico de los modelos de bloques completos al azar. Cada fila corresponde a una variable. El panel izquierdo muestra los residuos de las 24 parcelas frente a los valores ajustados y permite examinar cambios en la dispersión. El panel derecho compara los residuos ordenados con los cuantiles de una distribución normal.
+
 ## 4. Discusión
 
 En Vista Florida, INIA 104 Blanco produjo 3,53 t/ha más que Santeño en rendimiento total (intervalo de confianza simultáneo del 95 % de Tukey de 0,81 a 6,25 t/ha). La diferencia tiene interés para la selección local, aunque la amplitud del intervalo deja abierta la magnitud de la ventaja en estas condiciones. Ajo Cañetano también superó a Santeño en rendimiento total. Las comparaciones de INIA 104 Blanco con Ajo Cañetano y Ajo Chino dejaron sin resolver el orden entre estos materiales. Con cuatro parcelas por cultivar, los tres merecen continuar en evaluación cuando el criterio de selección es la producción por superficie.
@@ -215,10 +222,3 @@ Blanco y Chino produjeron bulbos con distinto número de dientes y distribución
 - Singh, R. K., Dwivedi, S. V., Kumar, M., Priyadarsini, S., & Singh, S. (2025). Genetic variability studies based on agro-morphological and quality traits in Indian garlic clones under the Bundelkhand region. *New Zealand Journal of Crop and Horticultural Science*, 53, 2285–2302. https://doi.org/10.1080/01140671.2025.2461525
 - Volk, G. M., & Stern, D. (2009). Phenotypic characteristics of ten garlic cultivars grown at different North American locations. *HortScience*, 44(5), 1238–1247. https://doi.org/10.21273/HORTSCI.44.5.1238
 - Wu, C., et al. (2016). Response of garlic (*Allium sativum* L.) bolting and bulbing to temperature and photoperiod treatments. *Biology Open*, 5(4), 507–518. https://doi.org/10.1242/bio.016444
-
-
-## Material suplementario
-
-![Diagnóstico de las seis variables: residuos frente a valores ajustados y gráficos Q–Q](../results/diagnostico_residuos_2025.svg)
-
-**Figura S1.** Diagnóstico de los modelos de bloques completos al azar. Cada fila corresponde a una variable. El panel izquierdo muestra los residuos de las 24 parcelas frente a los valores ajustados y permite examinar cambios en la dispersión. El panel derecho compara los residuos ordenados con los cuantiles de una distribución normal.
