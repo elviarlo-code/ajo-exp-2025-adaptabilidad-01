@@ -16,6 +16,7 @@ RESPONSES = {
     "peso_bulbo_gr": "Peso medio del bulbo (g)",
     "ancho_bulbo_mm": "Ancho del bulbo (mm)",
     "longitud_bulbo_mm": "Longitud del bulbo (mm)",
+    "num_dientes": "Dientes por bulbo",
 }
 
 

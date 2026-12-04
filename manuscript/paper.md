@@ -4,7 +4,7 @@
 
 ## Resumen
 
-Se evaluaron seis cultivares de ajo (*Allium sativum* L.) en la Estación Experimental Agraria Vista Florida, Lambayeque, durante la campaña 2025. El ensayo se condujo en un diseño de bloques completos al azar con cuatro bloques y 24 parcelas. El rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho y la longitud del bulbo se analizaron mediante ANOVA en bloques y comparaciones de Tukey al 5 %. Los días a madurez se describieron por cultivar. Se detectaron diferencias entre cultivares para los dos rendimientos y los tres rasgos del bulbo. INIA 104 Blanco registró las mayores medias de rendimiento total (8,82 t/ha) y comercial estimado (8,68 t/ha). En rendimiento total, INIA 104 Blanco y Ajo Cañetano superaron a Santeño. En rendimiento comercial estimado, se detectó una diferencia entre INIA 104 Blanco y Santeño. Santeño alcanzó la madurez a los 140 días después de la siembra, 32 días antes que los otros cultivares. Los resultados respaldan la evaluación de INIA 104 Blanco por su desempeño productivo y de Santeño por su precocidad en futuras campañas.
+Se evaluaron seis cultivares de ajo (*Allium sativum* L.) en la Estación Experimental Agraria Vista Florida, Lambayeque, durante la campaña 2025. El ensayo se condujo en un diseño de bloques completos al azar con cuatro bloques y 24 parcelas. El rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho, la longitud y el número de dientes por bulbo se analizaron mediante ANOVA en bloques y comparaciones de Tukey al 5 %. Los días a madurez se describieron por cultivar. Se detectaron diferencias entre cultivares para los dos rendimientos y los cuatro rasgos del bulbo. INIA 104 Blanco registró las mayores medias de rendimiento total (8,82 t/ha) y comercial estimado (8,68 t/ha). En rendimiento total, INIA 104 Blanco y Ajo Cañetano superaron a Santeño. En rendimiento comercial estimado, se detectó una diferencia entre INIA 104 Blanco y Santeño. Santeño alcanzó la madurez a los 140 días después de la siembra, 32 días antes que los otros cultivares. Blanco presentó 9,40 dientes por bulbo y Chino 4,68. El 77,5 % de los bulbos de Blanco alcanzó los calibres 6 o 7. En el análisis de componentes principales (ACP), los dos primeros ejes resumieron el 79,2 % de la variación. Los resultados respaldan la evaluación de INIA 104 Blanco por su desempeño productivo y de Santeño por su precocidad en futuras campañas.
 
 ## Palabras clave
 
@@ -12,7 +12,7 @@ Se evaluaron seis cultivares de ajo (*Allium sativum* L.) en la Estación Experi
 
 ## Abstract
 
-Six garlic (*Allium sativum* L.) cultivars were evaluated at the Vista Florida Agricultural Experiment Station in Lambayeque, Peru, during the 2025 growing season. The trial followed a randomized complete block design with four blocks and 24 plots. Total yield, estimated marketable yield, mean bulb weight, bulb width, and bulb length were analyzed using a block-adjusted ANOVA and Tukey comparisons at the 5% level. Days to maturity were summarized by cultivar. Cultivars differed in both yield measures and all three bulb traits. INIA 104 Blanco recorded the highest mean total yield (8.82 t/ha) and estimated marketable yield (8.68 t/ha). INIA 104 Blanco and Ajo Cañetano yielded more than Santeño in total yield. For estimated marketable yield, a difference was detected between INIA 104 Blanco and Santeño. Santeño reached maturity 140 days after planting, 32 days earlier than the other cultivars. These findings support further evaluation of INIA 104 Blanco for its yield performance and Santeño for its earliness.
+Six garlic (*Allium sativum* L.) cultivars were evaluated at the Vista Florida Agricultural Experiment Station in Lambayeque, Peru, during the 2025 growing season. The trial followed a randomized complete block design with four blocks and 24 plots. Total yield, estimated marketable yield, mean bulb weight, bulb width, bulb length, and clove count per bulb were analyzed using a block-adjusted ANOVA and Tukey comparisons at the 5% level. Days to maturity were summarized by cultivar. Cultivars differed in both yield measures and all four bulb traits. INIA 104 Blanco recorded the highest mean total yield (8.82 t/ha) and estimated marketable yield (8.68 t/ha). INIA 104 Blanco and Ajo Cañetano yielded more than Santeño in total yield. For estimated marketable yield, a difference was detected between INIA 104 Blanco and Santeño. Santeño reached maturity 140 days after planting, 32 days earlier than the other cultivars. Blanco averaged 9.40 cloves per bulb and Chino 4.68. In Blanco, 77.5% of sampled bulbs were in size classes 6 or 7. The first two principal components accounted for 79.2% of the variation. These findings support further evaluation of INIA 104 Blanco for its yield performance and Santeño for its earliness.
 
 ## Keywords
 
@@ -34,7 +34,7 @@ En el Perú, el Instituto Nacional de Innovación Agraria (INIA) documentó que 
 
 El presente estudio forma parte de la etapa inicial del desarrollo de una tecnología regional de semilla de ajo para Lambayeque. En esta etapa, la evaluación en campo busca identificar cultivares con características productivas y comerciales de interés para futuras evaluaciones y para la eventual multiplicación de semilla.
 
-El objetivo fue comparar el rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho y la longitud del bulbo de seis cultivares de ajo evaluados en la EEA Vista Florida durante la campaña 2025, así como describir sus días a madurez. La hipótesis de trabajo fue que, bajo las condiciones del ensayo, los cultivares diferían en rendimiento y en las características del bulbo. Se consideró la duración del ciclo como un criterio complementario para la selección preliminar de materiales.
+El objetivo fue comparar el rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho, la longitud y el número de dientes por bulbo de seis cultivares de ajo evaluados en la EEA Vista Florida durante la campaña 2025, describir la distribución por calibre y los días a madurez, y explorar qué combinaciones de rendimiento, tamaño del bulbo y número de dientes caracterizaron a los cultivares. La hipótesis de trabajo fue que, bajo las condiciones del ensayo, los cultivares diferían en rendimiento y en las características del bulbo. Se consideró la duración del ciclo como un criterio complementario para la selección preliminar de materiales.
 
 ## 2. Materiales y métodos
 
@@ -90,13 +90,15 @@ Las parcelas recibieron el mismo manejo de preparación del suelo, siembra, rieg
 
 Cada cultivar se cosechó al alcanzar la madurez, determinada en campo por la formación de los dientes del bulbo y su separación visible entre sí. La duración del ciclo se expresó en días después de la siembra (DDS).
 
-El rendimiento total se calculó sumando el peso de los diez bulbos de la submuestra y el peso del resto de la cosecha. La clasificación comercial operativa del procesamiento consideró el calibre ≥ 5. Para estimar el peso comercial de la parcela, se sumó el peso comercial de la submuestra al peso comercial estimado del resto de la cosecha. Este último se obtuvo multiplicando el peso del resto por la proporción comercial en peso de la submuestra. Ambos pesos de parcela se dividieron por el área registrada y se convirtieron a t/ha. Los rasgos de peso, ancho y longitud del bulbo se resumieron como medias por parcela. [Criterios de procesamiento](../protocols/datasets.md) · [Auditoría de las parcelas](../protocols/auditoria_articulo_2025.md)
+El rendimiento total se calculó sumando el peso de los diez bulbos de la submuestra y el peso del resto de la cosecha. La clasificación comercial operativa del procesamiento consideró el calibre ≥ 5. Para estimar el peso comercial de la parcela, se sumó el peso comercial de la submuestra al peso comercial estimado del resto de la cosecha. Este último se obtuvo multiplicando el peso del resto por la proporción comercial en peso de la submuestra. Ambos pesos de parcela se dividieron por el área registrada y se convirtieron a t/ha. El peso, el ancho, la longitud y el número de dientes de los diez bulbos se promediaron por parcela. Para cada cultivar se contó el número de bulbos de cada calibre y se dividió por los 40 bulbos muestreados para obtener los porcentajes. [Criterios de procesamiento](../protocols/datasets.md) · [Auditoría de las parcelas](../protocols/auditoria_articulo_2025.md)
 
 ### 2.4. Análisis estadístico
 
-Para el rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho y la longitud del bulbo se ajustaron modelos aditivos con efectos de cultivar y bloque. La unidad experimental fue la parcela, con cuatro repeticiones por cultivar y 24 observaciones por variable. Para los tres rasgos del bulbo se utilizó la media de los diez bulbos evaluados en cada parcela. El efecto global de cultivar se evaluó mediante la prueba *F* del ANOVA (5 grados de libertad para cultivar, 3 para bloque y 15 para el error residual).
+Para el rendimiento total, el rendimiento comercial estimado, el peso medio, el ancho, la longitud y el número de dientes por bulbo se ajustaron modelos aditivos con efectos de cultivar y bloque. La unidad experimental fue la parcela, con cuatro repeticiones por cultivar y 24 observaciones por variable. Para los cuatro rasgos del bulbo se utilizó la media de los diez bulbos evaluados en cada parcela. El efecto global de cultivar se evaluó mediante la prueba *F* del ANOVA (5 grados de libertad para cultivar, 3 para bloque y 15 para el error residual).
 
 Para cada variable se estimaron las 15 diferencias de medias entre pares de cultivares y sus intervalos de confianza simultáneos del 95 % (IC) mediante el procedimiento de Tukey, con el cuadrado medio residual del modelo. El ajuste por comparaciones múltiples se aplicó por separado a cada variable. Se examinó la dispersión de los residuos frente a los valores ajustados y su aproximación a la normalidad mediante gráficos Q–Q. Los días desde la siembra hasta la madurez de cosecha se resumieron por cultivar. Los diagnósticos por variable se presentan en la Figura S1 del material suplementario. [Script del análisis](../scripts/analisis_articulo_2025.py) · [Diagnóstico de residuos](../results/diagnostico_residuos_2025.svg)
+
+El ACP exploratorio utilizó una observación por parcela y cinco variables: rendimiento total, peso, ancho, longitud y número de dientes por bulbo. Para cada variable se restó la media del bloque y se dividió por la desviación estándar de los 24 valores centrados. Se aplicó una descomposición en valores singulares y se interpretaron los dos primeros componentes mediante sus correlaciones con las variables y las posiciones de las parcelas y de las medias de cada cultivar. El rendimiento comercial estimado y las clases de calibre se describieron por separado porque su cálculo incorpora información de peso o ancho. [Procesamiento del ACP y los calibres](../scripts/perfiles_ajo_2025.py)
 
 ## 3. Resultados
 
@@ -118,24 +120,49 @@ La Figura 1 muestra los rendimientos de las cuatro parcelas de cada cultivar y p
 
 ### 3.2. Características del bulbo
 
-Se detectaron diferencias entre cultivares en peso medio (*p* = 0,001013), ancho (*p* = 0,002072) y longitud (*p* = 0,000029). INIA 104 Blanco registró las mayores medias de los tres rasgos. En peso medio compartió grupo de Tukey con Ajo Chino y Santeño, y en ancho con Ajo Chino. En longitud de bulbo superó a los otros cinco cultivares según Tukey (Tabla 1).
+Se detectaron diferencias entre cultivares en peso medio (*p* = 0,001013), ancho (*p* = 0,002072) y longitud (*p* = 0,000029). INIA 104 Blanco registró las mayores medias de peso, ancho y longitud. En peso medio compartió grupo de Tukey con Ajo Chino y Santeño, y en ancho con Ajo Chino. En longitud de bulbo superó a los otros cinco cultivares según Tukey (Tabla 1).
+
+El número medio de dientes varió entre cultivares (*F*₅,₁₅ = 8,961, *p* = 0,000418). INIA 104 Blanco presentó 4,73 dientes más por bulbo que Chino (IC simultáneo del 95 % de 1,54 a 7,91). Santeño también superó a Chino, con una diferencia de 5,35 dientes (IC de 2,17 a 8,53).
 
 **Tabla 1. Rendimiento, características del bulbo y madurez de seis cultivares de ajo en la EEA Vista Florida, campaña 2025**
 
-| Cultivar | Rendimiento total (t/ha) | Rendimiento comercial estimado (t/ha) | Peso medio del bulbo (g) | Ancho del bulbo (mm) | Longitud del bulbo (mm) | Madurez (DDS) |
-|---|---:|---:|---:|---:|---:|---:|
-| INIA 104 Blanco | 8,82 a | 8,68 a | 64,16 a | 60,79 a | 49,79 a | 172 |
-| Ajo Cañetano | 8,04 a | 7,44 ab | 44,65 bc | 52,88 b | 42,49 bc | 172 |
-| Ajo Chino | 7,71 ab | 7,71 ab | 58,89 ab | 56,16 ab | 44,13 b | 172 |
-| Ajo Kiyan | 7,04 ab | 5,78 ab | 47,68 bc | 50,64 b | 40,68 bc | 172 |
-| INIA 105 Donajus | 6,81 ab | 6,12 ab | 38,76 c | 49,83 b | 39,52 bc | 172 |
-| Ajo Santeño | 5,29 b | 4,71 b | 56,70 ab | 51,08 b | 37,38 c | 140 |
-| *F* del efecto de cultivar (5, 15 gl) | 4,197 | 4,584 | 7,548 | 6,518 | 14,394 | — |
-| *p* del efecto de cultivar | 0,013823 | 0,009754 | 0,001013 | 0,002072 | 0,000029 | — |
+| Cultivar | Rendimiento total (t/ha) | Rendimiento comercial estimado (t/ha) | Peso medio del bulbo (g) | Ancho del bulbo (mm) | Longitud del bulbo (mm) | Dientes por bulbo | Madurez (DDS) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| INIA 104 Blanco | 8,82 a | 8,68 a | 64,16 a | 60,79 a | 49,79 a | 9,40 ab | 172 |
+| Ajo Cañetano | 8,04 a | 7,44 ab | 44,65 bc | 52,88 b | 42,49 bc | 6,30 bc | 172 |
+| Ajo Chino | 7,71 ab | 7,71 ab | 58,89 ab | 56,16 ab | 44,13 b | 4,68 c | 172 |
+| Ajo Kiyan | 7,04 ab | 5,78 ab | 47,68 bc | 50,64 b | 40,68 bc | 6,23 bc | 172 |
+| INIA 105 Donajus | 6,81 ab | 6,12 ab | 38,76 c | 49,83 b | 39,52 bc | 8,18 ab | 172 |
+| Ajo Santeño | 5,29 b | 4,71 b | 56,70 ab | 51,08 b | 37,38 c | 10,03 a | 140 |
+| *F* del efecto de cultivar (5, 15 gl) | 4,197 | 4,584 | 7,548 | 6,518 | 14,394 | 8,961 | — |
+| *p* del efecto de cultivar | 0,013823 | 0,009754 | 0,001013 | 0,002072 | 0,000029 | 0,000418 | — |
 
 Las medias se calcularon a partir de cuatro parcelas por cultivar. Dentro de cada columna, los cultivares que comparten alguna letra no presentaron diferencias detectables según Tukey al 5 %, con el error residual del ANOVA en bloques. Las letras se interpretan por separado para cada variable. DDS = días después de la siembra. La duración a madurez se presenta de forma descriptiva. El rendimiento comercial de la parcela se estimó a partir de la proporción comercial en peso de la submuestra.
 
 [Base por parcela](../data/processed/parcelas_cuantitativas.csv) · [Script de ANOVA y Tukey](../scripts/analisis_articulo_2025.py) · [Auditoría del análisis](../protocols/auditoria_articulo_2025.md)
+
+### 3.3. Distribución por calibre
+
+En INIA 104 Blanco, 31 de los 40 bulbos alcanzaron los calibres 6 o 7. En Chino, los 40 bulbos alcanzaron al menos el calibre 5, con 23 en calibre 6. Cañetano concentró 28 bulbos en calibre 5. Estas frecuencias describen la submuestra de cada cultivar.
+
+**Tabla 2. Número y porcentaje de bulbos por calibre.** Se evaluaron diez bulbos en cada una de cuatro parcelas por cultivar. La última columna agrupa las clases comerciales según el criterio del ensayo.
+
+| Cultivar | Calibre 3 | Calibre 4 | Calibre 5 | Calibre 6 | Calibre 7 | Calibre ≥ 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| INIA 104 Blanco | 0 (0 %) | 1 (2,5 %) | 8 (20 %) | 23 (57,5 %) | 8 (20 %) | 39 (97,5 %) |
+| Ajo Cañetano | 0 (0 %) | 3 (7,5 %) | 28 (70 %) | 9 (22,5 %) | 0 (0 %) | 37 (92,5 %) |
+| Ajo Chino | 0 (0 %) | 0 (0 %) | 17 (42,5 %) | 23 (57,5 %) | 0 (0 %) | 40 (100 %) |
+| Ajo Kiyan | 0 (0 %) | 8 (20 %) | 25 (62,5 %) | 7 (17,5 %) | 0 (0 %) | 32 (80 %) |
+| INIA 105 Donajus | 0 (0 %) | 7 (17,5 %) | 29 (72,5 %) | 4 (10 %) | 0 (0 %) | 33 (82,5 %) |
+| Ajo Santeño | 2 (5 %) | 5 (12,5 %) | 27 (67,5 %) | 6 (15 %) | 0 (0 %) | 33 (82,5 %) |
+
+### 3.4. Perfiles multivariados
+
+El primer componente explicó el 52,6 % de la variación y presentó sus mayores correlaciones con ancho (0,94), longitud (0,81) y peso (0,77), seguidos del rendimiento total (0,70). INIA 104 Blanco alcanzó la mayor puntuación media en este eje. El segundo componente explicó otro 26,6 % y se asoció principalmente con el número de dientes (0,85). Santeño tuvo la mayor puntuación media en este componente y quedó en el lado opuesto a Chino y Cañetano (Figura 3).
+
+![Posiciones de las parcelas y correlaciones de las cinco variables con los primeros componentes](../figures/acp_perfiles_2025.svg)
+
+**Figura 3.** ACP de 24 parcelas después de centrar las variables por bloque y estandarizarlas. Los símbolos pequeños representan parcelas y los grandes con borde negro, la media de cada cultivar. Las barras indican la dirección e intensidad de la correlación de cada rasgo con CP1 y CP2.
 
 ## 4. Discusión
 
@@ -149,13 +176,17 @@ Para el rendimiento comercial estimado, la ventaja de INIA 104 Blanco sobre Sant
 
 La precocidad aporta un criterio de selección diferente. Santeño alcanzó la formación y separación de dientes a los 140 días después de la siembra, 32 días antes que los otros cinco materiales. En el ambiente semiárido de baja altitud de Mossoró, Brasil, Pereira et al. (2025) también registraron fechas de cosecha diferenciadas. Allí, ‘Inhumas Casca Roxa’ se cosechó a los 120 y 115 días en dos campañas y produjo 6,49 y 6,48 t/ha, respectivamente, entre los mayores rendimientos del ensayo. Este antecedente muestra que un material temprano puede destacar en producción dentro de su ambiente. En Lambayeque, precocidad y menor rendimiento coincidieron en Santeño durante 2025. Como cada cultivar se cosechó al alcanzar su madurez, el diseño impide aislar el efecto de la duración del ciclo. Para un productor que debe liberar el terreno en una fecha determinada, esos 32 días constituyen una diferencia agronómica cuya valoración económica queda abierta.
 
+INIA 104 Blanco y Chino ilustran por qué conviene considerar el tipo de bulbo al interpretar el rendimiento. Produjeron 8,82 y 7,71 t/ha, respectivamente, y Tukey dejó sin resolver la diferencia de rendimiento entre ambos. Sin embargo, Blanco tuvo, en promedio, casi el doble de dientes que Chino (9,40 frente a 4,68) y ocho de sus 40 bulbos alcanzaron el calibre 7. En Chino, los 40 bulbos se distribuyeron entre los calibres 5 y 6. Así, una proporción alta de bulbos comerciales fue compatible con dos perfiles distintos de tamaño y división interna. Los conteos por calibre describen la frecuencia de tamaños en la muestra, mientras que el rendimiento comercial estima el peso por superficie. La preferencia por uno de estos perfiles dependerá del uso y de los requisitos del comprador.
+
+El ACP ayuda a interpretar por qué el número de dientes añade información a las dimensiones externas. El ancho se relacionó estrechamente con el primer componente, mientras que el número de dientes tuvo una correlación débil con ese eje (0,16) y fuerte con el segundo (0,85). Santeño y Blanco compartieron un número elevado de dientes pese a ocupar posiciones alejadas en el eje de tamaño y rendimiento. Este patrón orienta la elección de rasgos para una segunda campaña. Las posiciones observadas corresponden a las cuatro parcelas de cada material en Vista Florida durante 2025.
+
 La selección para un programa regional de semilla exige distinguir el desempeño de una campaña de su repetibilidad. Girma et al. (2025) encontraron que un mismo genotipo de ajo ocupó el primer lugar en rendimiento comercial en tres ambientes etíopes y el undécimo en otro. Por su parte, Mulualem et al. (2025) detectaron efectos del año y de su interacción con la localidad sobre el rendimiento total en dos localidades del suroeste de Etiopía, sin detectar un efecto varietal en el análisis combinado. En Vista Florida, los cuatro bloques permiten comparar cultivares dentro de la campaña 2025. Una segunda campaña permitiría examinar si persisten la ventaja productiva de INIA 104 Blanco frente a Santeño y la diferencia en días a madurez. Ambos contrastes son relevantes para Lambayeque porque responden a decisiones distintas sobre producción por superficie y calendario de uso del terreno.
 
 ## 5. Conclusiones
 
 En la campaña 2025 de Vista Florida, INIA 104 Blanco registró las mayores medias de rendimiento total y comercial estimado. Superó a Santeño en ambos indicadores, mientras que Ajo Cañetano lo superó en rendimiento total. INIA 104 Blanco también presentó la mayor longitud de bulbo y compartió grupo estadístico en peso medio del bulbo con Ajo Chino y Santeño.
 
-Santeño alcanzó la madurez 32 días antes que los otros cultivares. El desempeño de INIA 104 Blanco y la precocidad de Santeño justifican evaluar ambos perfiles en campañas adicionales. Estas conclusiones se circunscriben a la localidad y campaña estudiadas.
+Blanco y Chino produjeron bulbos con distinto número de dientes y distribución de tamaños aun cuando su diferencia de rendimiento quedó sin resolver. Santeño alcanzó la madurez 32 días antes que los otros cultivares. El desempeño de INIA 104 Blanco y la precocidad de Santeño justifican evaluar ambos perfiles en campañas adicionales. Estas conclusiones se circunscriben a la localidad y campaña estudiadas.
 
 ## 6. Literatura citada
 
@@ -188,6 +219,6 @@ Santeño alcanzó la madurez 32 días antes que los otros cultivares. El desempe
 
 ## Material suplementario
 
-![Diagnóstico de las cinco variables: residuos frente a valores ajustados y gráficos Q–Q](../results/diagnostico_residuos_2025.svg)
+![Diagnóstico de las seis variables: residuos frente a valores ajustados y gráficos Q–Q](../results/diagnostico_residuos_2025.svg)
 
 **Figura S1.** Diagnóstico de los modelos de bloques completos al azar. Cada fila corresponde a una variable. El panel izquierdo muestra los residuos de las 24 parcelas frente a los valores ajustados y permite examinar cambios en la dispersión. El panel derecho compara los residuos ordenados con los cuantiles de una distribución normal.
